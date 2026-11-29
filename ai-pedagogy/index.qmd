@@ -1,6 +1,6 @@
 ---
-title: "AI and Pedagogy Reading Group"
-subtitle: "Calvin University · organized by Ken Arnold and Craig Mattson"
+title: "Reading Between the Prompts"
+subtitle: "organized by Ken Arnold and Craig Mattson at Calvin University"
 description: "A monthly reading group on empirical research at the intersection of AI, teaching, and learning, read alongside David I. Smith's *Everyday Christian Teaching*."
 toc: false
 ---
