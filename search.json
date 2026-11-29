@@ -133,6 +133,13 @@
     "text": "Educational Technology\n\nMoodle-Palette is a keyboard-based interface for Moodle. It also serves as a playground for various ways of incorporating privacy-sensitive AI into instructors’ workflows for content creation and feedback.\nzylabs-libs is a collection of Python shim code to help instructors develop ZyLabs questions that give students better feedback.\nCalgen: a tool for helping instructors (and eventually students) import their course schedules into their calendars."
   },
   {
+    "objectID": "projects.html#teaching-and-pedagogy",
+    "href": "projects.html#teaching-and-pedagogy",
+    "title": "Projects",
+    "section": "Teaching and Pedagogy",
+    "text": "Teaching and Pedagogy\n\nAI and Pedagogy Reading Group: a monthly reading group I co-organize with Craig Mattson, discussing empirical research on AI in teaching and learning alongside David I. Smith’s Everyday Christian Teaching."
+  },
+  {
     "objectID": "projects.html#other-projects",
     "href": "projects.html#other-projects",
     "title": "Projects",
@@ -963,7 +970,7 @@
     "href": "index.html#teaching",
     "title": "Ken Arnold",
     "section": "Teaching",
-    "text": "Teaching\nI teach computer science, data science, and machine learning. Recent classes:\n\nCS 212 Data Structures and Algorithms (Fall 2026)\nCS 300 special topics\n\nFall 2025: Human-Centered AI\nFall 2024: Human-Computer Interaction (HCI)\n\nDATA 202 Data Science 2, a data wrangling, predictive modeling, and visualization course in Python (pandas, plotly, sklearn, etc.), with a project emphasis. (In prior years I taught this using R tidyverse.)\nCS 375 / 376 AI and Machine Learning, formerly CS 344 Artificial Intelligence, a hands-on (but also concept-heavy) machine learning course based F. Chollet’s Deep Learning with Python (formerly, based on the fast.ai course) and Hugging Face Transformers\nCS 108 Introduction to Computing and CS 106, Calvin’s first-year Computer Science courses, in Python.\nINFO 602 Predictive Analytics (for Calvin’s MBA program)\n\nSee CV for others."
+    "text": "Teaching\nI teach computer science, data science, and machine learning. Recent classes:\n\nCS 212 Data Structures and Algorithms (Fall 2026)\nCS 300 special topics\n\nFall 2025: Human-Centered AI\nFall 2024: Human-Computer Interaction (HCI)\n\nDATA 202 Data Science 2, a data wrangling, predictive modeling, and visualization course in Python (pandas, plotly, sklearn, etc.), with a project emphasis. (In prior years I taught this using R tidyverse.)\nCS 375 / 376 AI and Machine Learning, formerly CS 344 Artificial Intelligence, a hands-on (but also concept-heavy) machine learning course based F. Chollet’s Deep Learning with Python (formerly, based on the fast.ai course) and Hugging Face Transformers\nCS 108 Introduction to Computing and CS 106, Calvin’s first-year Computer Science courses, in Python.\nINFO 602 Predictive Analytics (for Calvin’s MBA program)\n\nSee CV for others.\nI also co-organize the AI and Pedagogy Reading Group with Craig Mattson."
   },
   {
     "objectID": "index.html#doing-research-with-me",
