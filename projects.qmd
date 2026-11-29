@@ -2,6 +2,15 @@
 title: "Projects"
 ---
 
+<!--
+TODO
+
+- Thoughtful Add-in
+- Core Planner
+- Writing Engine?
+
+-->
+
 ## AI for Writers
 
 We develop tools to help writers serve their readers better without putting words in their mouths.
@@ -33,6 +42,10 @@ See the [Writing Prototypes](https://aitoolslab.github.io/writing-prototypes/) s
 - [Moodle-Palette](https://github.com/kcarnold/Moodle-Palette) is a keyboard-based interface for Moodle. It also serves as a playground for various ways of incorporating privacy-sensitive AI into instructors' workflows for content creation and feedback.
 - [zylabs-libs](https://github.com/kcarnold/zylabs-libs) is a collection of Python shim code to help instructors develop ZyLabs questions that give students better feedback.
 - [Calgen](https://github.com/kcarnold/calgen): a tool for helping instructors (and eventually students) import their course schedules into their calendars.
+
+## Teaching and Pedagogy
+
+- [AI and Pedagogy Reading Group](/ai-pedagogy/): a monthly reading group I co-organize with Craig Mattson, discussing empirical research on AI in teaching and learning alongside David I. Smith's *Everyday Christian Teaching*.
 
 ## Other Projects
 

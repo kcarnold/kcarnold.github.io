@@ -74,6 +74,8 @@ I teach computer science, data science, and machine learning. Recent classes:
 
 See CV for others.
 
+I also co-organize the [AI and Pedagogy Reading Group](/ai-pedagogy/) with Craig Mattson.
+
 ## Doing research with me
 
 I welcome students who are interested in human-computer interaction, machine learning, data science, interactive visualization, and Christian perspectives on data and computation. I have a range of ideas and ongoing projects, but bring your own interests too! Please contact me via email (Calvin: ka37) or Teams.
