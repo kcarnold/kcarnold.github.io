@@ -1,0 +1,51 @@
+---
+title: "AI and Pedagogy Reading Group"
+subtitle: "Calvin University · organized by Ken Arnold and Craig Mattson"
+description: "A monthly reading group on empirical research at the intersection of AI, teaching, and learning, read alongside David I. Smith's *Everyday Christian Teaching*."
+toc: false
+---
+
+## Next meeting
+
+::: {.callout-tip title="Tuesday, December 1 · 4:00 pm · Peet's Coffee"}
+**Topic: AI assistance and the skills it does (or doesn't) build.** We're repeating the October 2 discussion, since few of us could make that date.
+
+Readings:
+
+- Blog post: [AI assistance and coding skills](https://www.anthropic.com/research/AI-assistance-coding-skills) (short summary of the study)
+- Full paper: [arXiv:2601.20245](https://arxiv.org/abs/2601.20245)
+
+*Everyday Christian Teaching*: TODO — section to discuss (placeholder).
+:::
+
+## About the group
+
+Our goal is to form a small community of Christian scholars able to make wise pedagogical decisions on the basis of empirical research on AI. In monthly(ish) meetings, we discuss scholarly publications (mostly articles, some books) about empirical findings at the intersection of teaching and learning and AI. We draw on David I. Smith's [*Everyday Christian Teaching*](https://onchristianteaching.com/books/everyday-christian-teaching-a-guide-to-practicing-faith-in-the-classroom/) to guide attention to the spiritual and theological dimensions of the research under review — for example, using Smith's movements from *beginning* to *connecting* to *pausing* to situate empirical findings within a Christian habitus for classrooms.
+
+## How a meeting works
+
+Each meeting pairs one topic with a reading (usually an article, occasionally a book chapter) and a section of *Everyday Christian Teaching* that we bring into conversation with it (Bring your copy of the book if you have one.)
+
+## Past meetings
+
+| Date | Topic | Readings | *Everyday Christian Teaching* |
+|:--|:--|:--|:--|
+| Fri Oct 2 | AI assistance and coding skills | [Blog post](https://www.anthropic.com/research/AI-assistance-coding-skills) · [full paper](https://arxiv.org/abs/2601.20245) | either Framing or Assigning |
+| Fri Aug 28 | Assessment in a time of GenAI; "AI-giarism" | Thomas Corbin, Phillip Dawson, Danny Liu, "Talk is cheap: why structural assessment changes are needed for a time of GenAI" (2025-01-01; circulated by email)<br>Thomas Corbin, Phillip Dawson, Danny Liu, ["Do we worry about the use of artificial intelligence and plagiarism? Students' AI-giarism behaviour through the fraud triangle"](https://www.sciencedirect.com/science/article/abs/pii/S1096751625000806) (2025-03-15) | Connecting |
+| Thu Jul 16 | AI tutoring | [Brookings review of the research on generative AI in tutoring](https://www.brookings.edu/articles/what-the-research-shows-about-generative-ai-in-tutoring/), plus either [a positive take](https://www.nature.com/articles/s41598-025-97652-6) or [a cautious take](https://www.pnas.org/doi/10.1073/pnas.2422633122) | Beginning |
+
+The October 2 meeting was thinly attended, so we are revisiting that topic on December 1.
+
+## Ideas for future topics
+
+The running ideas list includes articles and books about:
+
+- instructor use of AI and its impacts
+- equity
+- cognitive offloading
+- writing
+- assessment
+
+## Join us
+
+Newcomers are welcome at any meeting without prior arrangement, and there's no need to have attended earlier ones. To get on the email list or suggest a reading, contact Ken Arnold or Craig Mattson.
