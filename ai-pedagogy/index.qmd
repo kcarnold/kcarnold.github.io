@@ -15,7 +15,7 @@ Readings:
 - Blog post: [AI assistance and coding skills](https://www.anthropic.com/research/AI-assistance-coding-skills) (short summary of the study)
 - Full paper: [arXiv:2601.20245](https://arxiv.org/abs/2601.20245)
 
-*Everyday Christian Teaching*: TODO — section to discuss (placeholder).
+*Everyday Christian Teaching* section: either Framing or Assigning
 :::
 
 ## About the group
