@@ -49,6 +49,7 @@ See the [Writing Prototypes](https://aitoolslab.github.io/writing-prototypes/) s
 
 ## Other Projects
 
+- [Tools](https://tools.kenarnold.org): miscellaneous apps, including a timer app that my kids like to use.
 - [X32 channel-mover script](https://github.com/kcarnold/channel-mover): a Streamlit app for moving channels around on a Behringer X32 soundboard.
 - [Nanomixer](https://github.com/nanomixer/nanomixer): A digital audio mixer, with ADAT I/O and processing on FPGA and web-based control
 
