@@ -144,7 +144,7 @@
     "href": "projects.html#other-projects",
     "title": "Projects",
     "section": "Other Projects",
-    "text": "Other Projects\n\nX32 channel-mover script: a Streamlit app for moving channels around on a Behringer X32 soundboard.\nNanomixer: A digital audio mixer, with ADAT I/O and processing on FPGA and web-based control"
+    "text": "Other Projects\n\nTools: miscellaneous apps, including a timer app that my kids like to use.\nX32 channel-mover script: a Streamlit app for moving channels around on a Behringer X32 soundboard.\nNanomixer: A digital audio mixer, with ADAT I/O and processing on FPGA and web-based control"
   },
   {
     "objectID": "ideas.html",
